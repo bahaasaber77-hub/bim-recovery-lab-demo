@@ -1,0 +1,33 @@
+ref,register,discipline,title,status,raised,updated,activity,due
+RFI-EL-0031,RFI,Electrical,Lighting layout conflicts with the ceiling grid in Zone A,open,2026-10-29,2026-11-13,C-BB-26-ZA-EL-3157,2027-02-27
+RFI-EL-0034,RFI,Electrical,Lighting control panel location clashes with the BMS panel,open,2026-11-05,2026-11-05,C-BB-26-RO-EL-3120,2027-03-23
+RFI-EL-0040,RFI,Electrical,Access control door schedule does not match the architectural door schedule,open,2026-11-10,2026-11-10,BB-TC-ATP03-ES-1350,2027-04-21
+RFI-ME-0027,RFI,Mechanical,Roof duct route clashes with the fire piping,open,2026-11-01,2026-11-15,C-BB-23-RF-HV-2170,2026-12-04
+RFI-AR-0018,RFI,Architecture,Ceiling height below the duct in BOH corridors,open,2026-11-07,2026-11-07,C-BA-09-ST-AR-1140,2026-12-01
+RFI-TH-0009,RFI,Theming,Fixing detail for themed feature H01 on the gypsum wall,open,2026-11-09,2026-11-16,C-BA-05-ZH-TH-4005,2026-12-09
+NCR-AR-0006,NCR,Architecture,Screed level tolerance exceeded in the walk area,open,2026-11-11,2026-11-11,C-BA-03-WA-AR-1000,2026-12-04
+NCR-ME-0004,NCR,Mechanical,Chilled water pipe insulation joints not sealed,open,2026-11-13,2026-11-17,C-BA-23-LW-HV-2190,2026-12-02
+NCR-EL-0003,NCR,Electrical,Earthing conductor size below the approved drawing,open,2026-11-14,2026-11-14,C-BB-26-GN-EL-3140,2026-12-05
+WIR-EL-0112,WIR,Electrical,3rd fix lighting Zone A inspection before ceiling close-up,open,2026-11-16,2026-11-16,C-BB-26-ZB-EL-3157,2027-03-11
+WIR-ES-0058,WIR,Electrical,BMS DDC panel termination inspection,open,2026-11-15,2026-11-15,BB-TC-ATP03-ES-1340,2027-04-12
+WIR-FF-0045,WIR,Fire Fighting,Pressure test of the fire piping in Zone B,open,2026-11-12,2026-11-18,C-BB-21-ZB-FF-2005,2026-12-04
+WIR-AR-0090,WIR,Architecture,Flood test of the waterproofing in wet areas,open,2026-11-10,2026-11-17,C-BA-09-WE-AR-1160,2026-11-29
+WIR-GN-0012,WIR,General,Pre-inspection before the civil defence full-load test,open,2026-11-17,2026-11-17,BB-TC-CL-.2,2027-05-07
+MIR-EL-0071,MIR,Electrical,Cable tray and trunking for Zone B,open,2026-11-08,2026-11-14,C-BB-26-ZB-EL-3010,2026-12-05
+MIR-ME-0038,MIR,Mechanical,Galvanized steel duct and fittings for the roof,open,2026-11-06,2026-11-13,C-BA-23-RF-HV-2210,2026-12-02
+MIR-AR-0052,MIR,Architecture,Porcelain wall tiles WF-07 / WF-08,open,2026-11-09,2026-11-15,C-BA-09-WE-AR-1160,2026-11-29
+MIR-EL-0075,MIR,Electrical,Audio visual first-fix material,open,2026-11-13,2026-11-13,C-BB-27-ZB-EL-3220,2026-12-09
+RFI-ME-0022,RFI,Mechanical,Hanger spacing for MEP supports,responded,2026-10-10,2026-11-07,C-BA-23-LW-HV-2001,
+RFI-AR-0015,RFI,Architecture,Screed thickness at Zone F,responded,2026-10-15,2026-10-30,C-BA-03-ZF-AR-1000,
+NCR-AR-0005,NCR,Architecture,Gypsum board joints not taped before paint,responded,2026-10-28,2026-11-09,,
+WIR-EL-0098,WIR,Electrical,1st fix conduit inspection Zone A,responded,2026-11-04,2026-11-12,C-BB-26-GN-EL-3020,
+MIR-ME-0031,MIR,Mechanical,PPR and PEX water supply pipes,responded,2026-10-31,2026-11-10,C-BA-22-WE-PL-2070,
+RFI-EL-0019,RFI,Electrical,Socket heights in the party rooms,closed,2026-09-10,2026-10-02,,
+RFI-TH-0004,RFI,Theming,Colour reference for themed feature B01,closed,2026-09-16,2026-10-09,,
+NCR-ST-0002,NCR,Structure,Anchor embedment depth below specification,closed,2026-08-23,2026-09-20,,
+WIR-AR-0071,WIR,Architecture,Blockwork alignment inspection,closed,2026-09-25,2026-10-10,,
+WIR-ME-0033,WIR,Mechanical,"Duct leakage test, lower area",closed,2026-10-04,2026-10-20,,
+MIR-AR-0040,MIR,Architecture,Gypsum board and metal studs,closed,2026-08-31,2026-09-18,,
+MIR-FF-0021,MIR,Fire Fighting,Black steel fire piping and fittings,closed,2026-09-22,2026-10-06,,
+MIR-EL-0060,MIR,Electrical,LV cables and wires,closed,2026-09-30,2026-10-13,,
+RFI-ME-0011,RFI,Mechanical,Chilled water riser location,closed,2026-08-19,2026-09-05,,
